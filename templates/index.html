@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Scraper</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>🔍 Web Scraper</h1>
+        <p class="subtitle">Extraia informações de qualquer página web</p>
+        
+        <form id="scraperForm">
+            <div class="form-group">
+                <label for="url">URL da página:</label>
+                <input type="url" id="url" name="url" placeholder="https://exemplo.com" required>
+            </div>
+            
+            <div class="form-group">
+                <label>O que deseja extrair:</label>
+                <div class="options">
+                    <label class="option">
+                        <input type="radio" name="opcao" value="1" required>
+                        <span>📌 Títulos (h1)</span>
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="opcao" value="2">
+                        <span>📑 Subtítulos (h2)</span>
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="opcao" value="3">
+                        <span>📝 Parágrafos (p)</span>
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="opcao" value="4">
+                        <span>🔗 Links (a)</span>
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="opcao" value="5">
+                        <span>📄 Todos os textos</span>
+                    </label>
+                </div>
+            </div>
+            
+            <button type="submit" id="submitBtn">
+                <span class="btn-text">Extrair Dados</span>
+                <span class="btn-loading">Processando...</span>
+            </button>
+        </form>
+        
+        <div id="results" class="results hidden">
+            <div class="results-header">
+                <h2 id="resultsTitle">Resultados</h2>
+                <span id="resultsCount" class="count-badge"></span>
+            </div>
+            <div id="resultsContent" class="results-content"></div>
+        </div>
+        
+        <div id="error" class="error hidden"></div>
+    </div>
+    
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
