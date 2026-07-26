@@ -1,7 +1,7 @@
 # 🔍 Web Scraper Page
 
 <p align="center">
-  <img src="https://cdn.discordapp.com/attachments/1520892831298879551/1528521218322469105/3f149f19-3e82-41bd-96ed-cc383302042d.png?ex=6a5e99d0&is=6a5d4850&hm=44206d3ebe45c851ed7f218c4bd2392fc6ed4ab594cf7e9e5eed491510316587" alt="Demonstração do Web Scraper" width="600px">
+  <img src="https://media.discordapp.net/attachments/1520892831298879551/1528521218322469105/3f149f19-3e82-41bd-96ed-cc383302042d.png?ex=6a672b90&is=6a65da10&hm=07888dec2ae8df68210d701a59bb92dce796353d349310bded2192f5773f4e87&=&format=webp&quality=lossless" alt="Demonstração do Web Scraper" width="800px">
 </p>
 
 <p align="center">
